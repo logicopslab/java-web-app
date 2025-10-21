@@ -1,4 +1,4 @@
-FROM adoptopenjdk/openjdk11:alpine-slim as build
+FROM adoptopenjdk/openjdk11:alpine-slim AS build
 WORKDIR /workspace/app
 
 COPY mvnw .
